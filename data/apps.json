@@ -60,7 +60,7 @@
       "releaseDate": "2026-11-26",
       "updated": "2026-11-30",
       "minAndroid": "7.0",
-      "changelog": "• Institute mode: main teacher + subject teachers (Maths, Geography…), each with their own batches and permissions\n• New hand-drawn welcome guide for first-time users\n• Teachers can reset a forgotten password with an email code\n• Attendance works without internet and syncs automatically\n• Hindi and Marathi for students and parents\n• Safer login storage and many security fixes",
+      "changelog": "• Institute mode: main teacher + subject teachers (Maths, Geography…), each with their own batches and permissions\n• New hand-drawn welcome guide for first-time users\n• Teachers can reset a forgotten password with an email code\n• Attendance works without internet and syncs automatically\n• Safer login storage and many security fixes",
       "color": "#2f5bff",
       "icon": "assets/apps/tutoza/icon.png",
       "screenshots": [
