@@ -51,14 +51,16 @@
         "Tests, marks and monthly PDF report cards",
         "Fees tracking, WhatsApp reminders and UPI payment",
         "Notes, notices and chat with families",
-        "Separate views for teachers, parents and students"
+        "Separate views for teachers, parents and students",
+        "Institute mode: add subject teachers with their own batches and permissions",
+        "Works offline for attendance; English, हिंदी and मराठी for students and parents"
       ],
-      "version": "1.0.1",
+      "version": "1.0.2",
       "size": "122 MB",
       "releaseDate": "2026-11-26",
-      "updated": "2026-11-27",
+      "updated": "2026-11-30",
       "minAndroid": "7.0",
-      "changelog": "• Photos are compressed before upload — notes load faster and use less data\n• Notes you've opened once now open instantly, even offline\n• Chat: loads the latest messages first, with \"Load earlier messages\"\n• Better security for accounts and join codes",
+      "changelog": "• Institute mode: main teacher + subject teachers (Maths, Geography…), each with their own batches and permissions\n• New hand-drawn welcome guide for first-time users\n• Teachers can reset a forgotten password with an email code\n• Attendance works without internet and syncs automatically\n• Hindi and Marathi for students and parents\n• Safer login storage and many security fixes",
       "color": "#2f5bff",
       "icon": "assets/apps/tutoza/icon.png",
       "screenshots": [
@@ -68,7 +70,7 @@
         "assets/apps/tutoza/shot-4.png",
         "assets/apps/tutoza/shot-5.png"
       ],
-      "downloadUrl": "https://github.com/Arkan17/arkan17.github.io/releases/download/tutoza-v1.0.1/Tutoza-1.0.1.apk",
+      "downloadUrl": "https://github.com/Arkan17/arkan17.github.io/releases/download/tutoza-v1.0.2/Tutoza-1.0.2.apk",
       "featured": true
     }
   ]
